@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:42:36.565Z",
+  "generatedAt": "2026-11-30T23:15:31.639Z",
   "topic": {
     "title": "Osservatorio Caso Delmastro",
     "subtitle": "Articoli, spunti e riassunti sul caso Delmastro, i soci e la bisteccheria",
@@ -94,8 +94,8 @@
     ]
   },
   "window": {
-    "from": "2026-10-16T09:42:36.565Z",
-    "to": "2026-11-30T09:42:36.565Z",
+    "from": "2026-10-16T23:15:31.639Z",
+    "to": "2026-11-30T23:15:31.639Z",
     "days": 45
   },
   "sources": [
@@ -140,10 +140,6 @@
       "articleCount": 1
     },
     {
-      "label": "affaritaliani.it",
-      "articleCount": 1
-    },
-    {
       "label": "fanpage.it",
       "articleCount": 1
     },
@@ -154,19 +150,24 @@
   ],
   "queries": [
     {
-      "label": "Delmastro generale",
-      "fetchedArticles": 16,
-      "uniqueArticles": 8
-    },
-    {
       "label": "Soci e societa'",
       "fetchedArticles": 16,
       "uniqueArticles": 8
     },
     {
+      "label": "Delmastro generale",
+      "fetchedArticles": 12,
+      "uniqueArticles": 6
+    },
+    {
       "label": "Persone collegate",
       "fetchedArticles": 16,
       "uniqueArticles": 4
+    },
+    {
+      "label": "Bisteccheria",
+      "fetchedArticles": 2,
+      "uniqueArticles": 1
     },
     {
       "label": "Filone giudiziario",
@@ -177,17 +178,12 @@
       "label": "Territorio",
       "fetchedArticles": 1,
       "uniqueArticles": 0
-    },
-    {
-      "label": "Bisteccheria",
-      "fetchedArticles": 1,
-      "uniqueArticles": 0
     }
   ],
   "tagSummary": [
     {
       "tag": "altro",
-      "count": 18
+      "count": 17
     },
     {
       "tag": "territorio",
@@ -195,10 +191,6 @@
     }
   ],
   "timeline": [
-    {
-      "date": "2026-10-16",
-      "count": 0
-    },
     {
       "date": "2026-10-17",
       "count": 0
@@ -241,7 +233,7 @@
     },
     {
       "date": "2026-10-27",
-      "count": 3
+      "count": 2
     },
     {
       "date": "2026-10-28",
@@ -378,6 +370,10 @@
     {
       "date": "2026-11-30",
       "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
     }
   ],
   "articles": [
@@ -402,10 +398,10 @@
       "decoderError": "Google News decoder response missing garturlres"
     },
     {
-      "id": "corriere.it__corriere della sera__delmastro via borse studio ragazzi indagati ira dell opposizione__2026-11-22T08:11:00.000Z",
-      "title": "Delmastro: via le borse di studio ai ragazzi indagati. Ira dell'opposizione",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUXk4eXpaUVBxLURFVmtSbGJDQVUyVEdnREdmM01WNHB6Ml9sTDc4Zmc1YlRtUlpQb0J2d24yajUzSm5SSGlkLVRSRmN4UWdyTXpucGFFUFQ4Y05jSW5uMERfalNBWloxWkY3dElIRlpYRzB5U2F4TDY5NENfbk9RSGxTbkx1ejE1T0FlOGJpQVFKdVJoXzdYN0todXpqbExFMG85bUk2VWZvTFQwQ2RaSUlNbG1qMjh6bzhXVzNJaGItU3AxblBkT2RhSVNnbnBjWUhEOXQtQkZUTlpYYzdtdFFzRGctYUtzR3p1VHNLQm9iMU5GamNR0gH8AUFVX3lxTE43ZS1oZ3ViNVl3cC1LNERkR0R2Wm9aWW56TnRrRm9GbGxRODA4TTU1R1luY1ZUQzktdWJtQ3RhTTNMUTF3VkIzalY5enVOZWlSakQ0VDhqel9sY2ZQYVFSZUFnYXJiZ1dCRDB6QThIblRtZXRKNVNNWWJnT3pWdDg3S1EzUEhya25KZlVMdV9VWUEyQ01DWXJJQk43SkVDQi16TnFJb2kwNWVmeW9OdWUwblhjZHl1RzlySnRWRlBmY0F0clIyeXBZY2JBWkZPNmxPZmhuREtEM0hmNWQzdGpXbXhqcVplYm5vWUJlVElIRzlFSjdtc0JpWmNfLQ?oc=5",
-      "googleNewsLink": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUXk4eXpaUVBxLURFVmtSbGJDQVUyVEdnREdmM01WNHB6Ml9sTDc4Zmc1YlRtUlpQb0J2d24yajUzSm5SSGlkLVRSRmN4UWdyTXpucGFFUFQ4Y05jSW5uMERfalNBWloxWkY3dElIRlpYRzB5U2F4TDY5NENfbk9RSGxTbkx1ejE1T0FlOGJpQVFKdVJoXzdYN0todXpqbExFMG85bUk2VWZvTFQwQ2RaSUlNbG1qMjh6bzhXVzNJaGItU3AxblBkT2RhSVNnbnBjWUhEOXQtQkZUTlpYYzdtdFFzRGctYUtzR3p1VHNLQm9iMU5GamNR0gH8AUFVX3lxTE43ZS1oZ3ViNVl3cC1LNERkR0R2Wm9aWW56TnRrRm9GbGxRODA4TTU1R1luY1ZUQzktdWJtQ3RhTTNMUTF3VkIzalY5enVOZWlSakQ0VDhqel9sY2ZQYVFSZUFnYXJiZ1dCRDB6QThIblRtZXRKNVNNWWJnT3pWdDg3S1EzUEhya25KZlVMdV9VWUEyQ01DWXJJQk43SkVDQi16TnFJb2kwNWVmeW9OdWUwblhjZHl1RzlySnRWRlBmY0F0clIyeXBZY2JBWkZPNmxPZmhuREtEM0hmNWQzdGpXbXhqcVplYm5vWUJlVElIRzlFSjdtc0JpWmNfLQ?oc=5",
+      "id": "corriere.it__corriere della sera__delmastro via borse studio ragazzi indagati ira dell opposizione__2026-11-22T08:00:00.000Z",
+      "title": "Delmastro: via le borse di studio ai ragazzi indagati. Ira dell’opposizione",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUXk4eXpaUVBxLURFVmtSbGJDQVUyVEdnREdmM01WNHB6Ml9sTDc4Zmc1YlRtUlpQb0J2d24yajUzSm5SSGlkLVRSRmN4UWdyTXpucGFFUFQ4Y05jSW5uMERfalNBWloxWkY3dElIRlpYRzB5U2F4TDY5NENfbk9RSGxTbkx1ejE1T0FlOGJpQVFKdVJoXzdYN0todXpqbExFMG85bUk2VWZvTFQwQ2RaSUlNbG1qMjh6bzhXVzNJaGItU3AxblBkT2RhSVNnbnBjWUhEOXQtQkZUTlpYYzdtdFFzRGctYUtzR3p1VHNLQm9iMU5GamNR?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUXk4eXpaUVBxLURFVmtSbGJDQVUyVEdnREdmM01WNHB6Ml9sTDc4Zmc1YlRtUlpQb0J2d24yajUzSm5SSGlkLVRSRmN4UWdyTXpucGFFUFQ4Y05jSW5uMERfalNBWloxWkY3dElIRlpYRzB5U2F4TDY5NENfbk9RSGxTbkx1ejE1T0FlOGJpQVFKdVJoXzdYN0todXpqbExFMG85bUk2VWZvTFQwQ2RaSUlNbG1qMjh6bzhXVzNJaGItU3AxblBkT2RhSVNnbnBjWUhEOXQtQkZUTlpYYzdtdFFzRGctYUtzR3p1VHNLQm9iMU5GamNR?oc=5",
       "source": "Corriere della Sera",
       "sourceHost": "corriere.it",
       "queryLabel": "Delmastro generale",
@@ -416,8 +412,8 @@
       "tags": [
         "altro"
       ],
-      "publishedAt": "2026-11-22T08:11:00.000Z",
-      "excerpt": "Delmastro: via le borse di studio ai ragazzi indagati. Ira dell'opposizione",
+      "publishedAt": "2026-11-22T08:00:00.000Z",
+      "excerpt": "Delmastro: via le borse di studio ai ragazzi indagati. Ira dell’opposizione",
       "originalLink": null,
       "decoderError": "Google News decoder response missing garturlres"
     },
@@ -428,10 +424,10 @@
       "googleNewsLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ2dRdHk5NjZnaXF0UWNRdnZXRDN3QWpTQXY4NUlwNXNCRnMtaXNqOVNkamYzT2FqX2w5d0NjWXJVcXQ2VU1YQmZncXVGelh0aGxfRmg2Yl9vWWpkNVQ2OWdSb0FCM19FZF9oTzNnajRCT3VrdmVVLWpoOVowQjU2cFhqTXJFUlkzeTI5eWg2ajBDUEVJNVpBYm5HUjlWUWRRSDFHSWhYbE1oQzg?oc=5",
       "source": "Quotidiano Nazionale",
       "sourceHost": "quotidiano.net",
-      "queryLabel": "Delmastro generale",
+      "queryLabel": "Bisteccheria",
       "matchedTerms": [
-        "Delmastro",
-        "Andrea Delmastro"
+        "Bisteccheria d'Italia",
+        "bisteccheria"
       ],
       "tags": [
         "altro"
@@ -736,26 +732,6 @@
       ],
       "publishedAt": "2026-10-27T07:00:00.000Z",
       "excerpt": "Attacco hacker alla Camera, violate le mail di Meloni, Delmastro e Formentini",
-      "originalLink": null,
-      "decoderError": "Google News decoder response missing garturlres"
-    },
-    {
-      "id": "affaritaliani.it__affaritaliani__attacco hacker camera deputati mirino caselle mail meloni delmastro formentini__2026-10-27T07:00:00.000Z",
-      "title": "Attacco hacker alla Camera dei deputati, nel mirino le caselle e-mail di Meloni, Delmastro e Formentini",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUGFhSlVnVTVuSmdKNW1wSm9UcXE5UzJlSkxYTHVXUHl5aTAyRjVVUFdLOExQQWdzQkl4cjNCU1BhYzhZbFJZS1UtbndGSENwRWx6Mm1tbjJYYXFzd25MMG5qQXhkZEVlYVBGTkRpOE9ha0tKQ0dtNGZYeEFlSlI5ZENINXhVMW9vS2lqVnJpUTMzdUhpSklTNUJXaURqT2ROSTdTVncwQUlTYy1pYnZHQU8wZ2xsQzJsLXppWFNxM1dFbElLbHEyV0ozWi1mc0c1bHpySXZiaVdlN3Nf?oc=5",
-      "googleNewsLink": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUGFhSlVnVTVuSmdKNW1wSm9UcXE5UzJlSkxYTHVXUHl5aTAyRjVVUFdLOExQQWdzQkl4cjNCU1BhYzhZbFJZS1UtbndGSENwRWx6Mm1tbjJYYXFzd25MMG5qQXhkZEVlYVBGTkRpOE9ha0tKQ0dtNGZYeEFlSlI5ZENINXhVMW9vS2lqVnJpUTMzdUhpSklTNUJXaURqT2ROSTdTVncwQUlTYy1pYnZHQU8wZ2xsQzJsLXppWFNxM1dFbElLbHEyV0ozWi1mc0c1bHpySXZiaVdlN3Nf?oc=5",
-      "source": "Affaritaliani",
-      "sourceHost": "affaritaliani.it",
-      "queryLabel": "Delmastro generale",
-      "matchedTerms": [
-        "Delmastro",
-        "Andrea Delmastro"
-      ],
-      "tags": [
-        "altro"
-      ],
-      "publishedAt": "2026-10-27T07:00:00.000Z",
-      "excerpt": "Attacco hacker alla Camera dei deputati, nel mirino le caselle e-mail di Meloni, Delmastro e Formentini",
       "originalLink": null,
       "decoderError": "Google News decoder response missing garturlres"
     },

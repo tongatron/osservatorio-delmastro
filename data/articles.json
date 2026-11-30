@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:39:54.271Z",
+  "generatedAt": "2026-11-30T09:42:36.565Z",
   "topic": {
     "title": "Osservatorio Caso Delmastro",
     "subtitle": "Articoli, spunti e riassunti sul caso Delmastro, i soci e la bisteccheria",
@@ -94,8 +94,8 @@
     ]
   },
   "window": {
-    "from": "2026-10-16T00:39:54.271Z",
-    "to": "2026-11-30T00:39:54.271Z",
+    "from": "2026-10-16T09:42:36.565Z",
+    "to": "2026-11-30T09:42:36.565Z",
     "days": 45
   },
   "sources": [
@@ -140,6 +140,10 @@
       "articleCount": 1
     },
     {
+      "label": "affaritaliani.it",
+      "articleCount": 1
+    },
+    {
       "label": "fanpage.it",
       "articleCount": 1
     },
@@ -150,14 +154,14 @@
   ],
   "queries": [
     {
-      "label": "Soci e societa'",
+      "label": "Delmastro generale",
       "fetchedArticles": 16,
       "uniqueArticles": 8
     },
     {
-      "label": "Delmastro generale",
-      "fetchedArticles": 14,
-      "uniqueArticles": 7
+      "label": "Soci e societa'",
+      "fetchedArticles": 16,
+      "uniqueArticles": 8
     },
     {
       "label": "Persone collegate",
@@ -166,7 +170,7 @@
     },
     {
       "label": "Filone giudiziario",
-      "fetchedArticles": 1,
+      "fetchedArticles": 2,
       "uniqueArticles": 0
     },
     {
@@ -183,7 +187,7 @@
   "tagSummary": [
     {
       "tag": "altro",
-      "count": 17
+      "count": 18
     },
     {
       "tag": "territorio",
@@ -237,7 +241,7 @@
     },
     {
       "date": "2026-10-27",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2026-10-28",
@@ -732,6 +736,26 @@
       ],
       "publishedAt": "2026-10-27T07:00:00.000Z",
       "excerpt": "Attacco hacker alla Camera, violate le mail di Meloni, Delmastro e Formentini",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "affaritaliani.it__affaritaliani__attacco hacker camera deputati mirino caselle mail meloni delmastro formentini__2026-10-27T07:00:00.000Z",
+      "title": "Attacco hacker alla Camera dei deputati, nel mirino le caselle e-mail di Meloni, Delmastro e Formentini",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUGFhSlVnVTVuSmdKNW1wSm9UcXE5UzJlSkxYTHVXUHl5aTAyRjVVUFdLOExQQWdzQkl4cjNCU1BhYzhZbFJZS1UtbndGSENwRWx6Mm1tbjJYYXFzd25MMG5qQXhkZEVlYVBGTkRpOE9ha0tKQ0dtNGZYeEFlSlI5ZENINXhVMW9vS2lqVnJpUTMzdUhpSklTNUJXaURqT2ROSTdTVncwQUlTYy1pYnZHQU8wZ2xsQzJsLXppWFNxM1dFbElLbHEyV0ozWi1mc0c1bHpySXZiaVdlN3Nf?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUGFhSlVnVTVuSmdKNW1wSm9UcXE5UzJlSkxYTHVXUHl5aTAyRjVVUFdLOExQQWdzQkl4cjNCU1BhYzhZbFJZS1UtbndGSENwRWx6Mm1tbjJYYXFzd25MMG5qQXhkZEVlYVBGTkRpOE9ha0tKQ0dtNGZYeEFlSlI5ZENINXhVMW9vS2lqVnJpUTMzdUhpSklTNUJXaURqT2ROSTdTVncwQUlTYy1pYnZHQU8wZ2xsQzJsLXppWFNxM1dFbElLbHEyV0ozWi1mc0c1bHpySXZiaVdlN3Nf?oc=5",
+      "source": "Affaritaliani",
+      "sourceHost": "affaritaliani.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-10-27T07:00:00.000Z",
+      "excerpt": "Attacco hacker alla Camera dei deputati, nel mirino le caselle e-mail di Meloni, Delmastro e Formentini",
       "originalLink": null,
       "decoderError": "Google News decoder response missing garturlres"
     },

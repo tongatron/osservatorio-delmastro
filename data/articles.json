@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:07:05.660Z",
+  "generatedAt": "2026-12-08T05:21:12.680Z",
   "topic": {
     "title": "Osservatorio Caso Delmastro",
     "subtitle": "Articoli, spunti e riassunti sul caso Delmastro, i soci e la bisteccheria",
@@ -94,8 +94,8 @@
     ]
   },
   "window": {
-    "from": "2026-10-23T16:07:05.660Z",
-    "to": "2026-12-07T16:07:05.660Z",
+    "from": "2026-10-24T05:21:12.680Z",
+    "to": "2026-12-08T05:21:12.680Z",
     "days": 45
   },
   "sources": [
@@ -117,6 +117,10 @@
     },
     {
       "label": "huffingtonpost.it",
+      "articleCount": 1
+    },
+    {
+      "label": "corriere.it",
       "articleCount": 1
     },
     {
@@ -147,8 +151,8 @@
   "queries": [
     {
       "label": "Delmastro generale",
-      "fetchedArticles": 16,
-      "uniqueArticles": 8
+      "fetchedArticles": 18,
+      "uniqueArticles": 9
     },
     {
       "label": "Soci e societa'",
@@ -161,12 +165,12 @@
       "uniqueArticles": 2
     },
     {
-      "label": "Filone giudiziario",
-      "fetchedArticles": 1,
+      "label": "Bisteccheria",
+      "fetchedArticles": 2,
       "uniqueArticles": 0
     },
     {
-      "label": "Bisteccheria",
+      "label": "Filone giudiziario",
       "fetchedArticles": 1,
       "uniqueArticles": 0
     }
@@ -174,14 +178,10 @@
   "tagSummary": [
     {
       "tag": "altro",
-      "count": 16
+      "count": 17
     }
   ],
   "timeline": [
-    {
-      "date": "2026-10-23",
-      "count": 0
-    },
     {
       "date": "2026-10-24",
       "count": 1
@@ -300,7 +300,7 @@
     },
     {
       "date": "2026-11-22",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-11-23",
@@ -361,6 +361,10 @@
     {
       "date": "2026-12-07",
       "count": 1
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0
     }
   ],
   "articles": [
@@ -421,6 +425,26 @@
       ],
       "publishedAt": "2026-11-26T08:00:00.000Z",
       "excerpt": "Stop alle borse di studio per gli studenti indagati: docenti e presidi contro la proposta di Delmastro",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "corriere.it__corriere della sera__delmastro via borse studio ragazzi indagati ira dell opposizione__2026-11-22T08:00:00.000Z",
+      "title": "Delmastro: via le borse di studio ai ragazzi indagati. Ira dell'opposizione",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUXk4eXpaUVBxLURFVmtSbGJDQVUyVEdnREdmM01WNHB6Ml9sTDc4Zmc1YlRtUlpQb0J2d24yajUzSm5SSGlkLVRSRmN4UWdyTXpucGFFUFQ4Y05jSW5uMERfalNBWloxWkY3dElIRlpYRzB5U2F4TDY5NENfbk9RSGxTbkx1ejE1T0FlOGJpQVFKdVJoXzdYN0todXpqbExFMG85bUk2VWZvTFQwQ2RaSUlNbG1qMjh6bzhXVzNJaGItU3AxblBkT2RhSVNnbnBjWUhEOXQtQkZUTlpYYzdtdFFzRGctYUtzR3p1VHNLQm9iMU5GamNR0gH8AUFVX3lxTE43ZS1oZ3ViNVl3cC1LNERkR0R2Wm9aWW56TnRrRm9GbGxRODA4TTU1R1luY1ZUQzktdWJtQ3RhTTNMUTF3VkIzalY5enVOZWlSakQ0VDhqel9sY2ZQYVFSZUFnYXJiZ1dCRDB6QThIblRtZXRKNVNNWWJnT3pWdDg3S1EzUEhya25KZlVMdV9VWUEyQ01DWXJJQk43SkVDQi16TnFJb2kwNWVmeW9OdWUwblhjZHl1RzlySnRWRlBmY0F0clIyeXBZY2JBWkZPNmxPZmhuREtEM0hmNWQzdGpXbXhqcVplYm5vWUJlVElIRzlFSjdtc0JpWmNfLQ?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUXk4eXpaUVBxLURFVmtSbGJDQVUyVEdnREdmM01WNHB6Ml9sTDc4Zmc1YlRtUlpQb0J2d24yajUzSm5SSGlkLVRSRmN4UWdyTXpucGFFUFQ4Y05jSW5uMERfalNBWloxWkY3dElIRlpYRzB5U2F4TDY5NENfbk9RSGxTbkx1ejE1T0FlOGJpQVFKdVJoXzdYN0todXpqbExFMG85bUk2VWZvTFQwQ2RaSUlNbG1qMjh6bzhXVzNJaGItU3AxblBkT2RhSVNnbnBjWUhEOXQtQkZUTlpYYzdtdFFzRGctYUtzR3p1VHNLQm9iMU5GamNR0gH8AUFVX3lxTE43ZS1oZ3ViNVl3cC1LNERkR0R2Wm9aWW56TnRrRm9GbGxRODA4TTU1R1luY1ZUQzktdWJtQ3RhTTNMUTF3VkIzalY5enVOZWlSakQ0VDhqel9sY2ZQYVFSZUFnYXJiZ1dCRDB6QThIblRtZXRKNVNNWWJnT3pWdDg3S1EzUEhya25KZlVMdV9VWUEyQ01DWXJJQk43SkVDQi16TnFJb2kwNWVmeW9OdWUwblhjZHl1RzlySnRWRlBmY0F0clIyeXBZY2JBWkZPNmxPZmhuREtEM0hmNWQzdGpXbXhqcVplYm5vWUJlVElIRzlFSjdtc0JpWmNfLQ?oc=5",
+      "source": "Corriere della Sera",
+      "sourceHost": "corriere.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-11-22T08:00:00.000Z",
+      "excerpt": "Delmastro: via le borse di studio ai ragazzi indagati. Ira dell'opposizione",
       "originalLink": null,
       "decoderError": "Google News decoder response missing garturlres"
     },
@@ -497,8 +521,8 @@
     {
       "id": "ansa.it__ansa__caso hydra si pente referente clan senese lombardia__2026-10-28T07:00:00.000Z",
       "title": "Caso Hydra, si pente il referente del clan Senese in Lombardia",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT2NfVmQ0SjBuYXBkdXRSRnN1WlBjSW5wd1owN0dncWJRRjhxN0xoMDJBVXdOQ1lyRkNoeHY0cWRXWlR6cGh6VlMzT0FKNGFiSEczRnNkbmpHMjJMWldKSF9UV0tySUZCZEE4UUpqcVhORDZIUF9zWlF4c0FZSWxNZ3J0cWY3dDhYVnBvSFo2TjRaZG0zMjZNdmtwWUJOS1I0Rm1uaXFmanpGVExJb19RYWtBS1MxZFhiZVYxOVdiTm5KaTNabmZIMTU3SHMxTVN6T2V4aG5obTF3N3BGY2drWXlBSkN5di1mYTJz?oc=5",
-      "googleNewsLink": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT2NfVmQ0SjBuYXBkdXRSRnN1WlBjSW5wd1owN0dncWJRRjhxN0xoMDJBVXdOQ1lyRkNoeHY0cWRXWlR6cGh6VlMzT0FKNGFiSEczRnNkbmpHMjJMWldKSF9UV0tySUZCZEE4UUpqcVhORDZIUF9zWlF4c0FZSWxNZ3J0cWY3dDhYVnBvSFo2TjRaZG0zMjZNdmtwWUJOS1I0Rm1uaXFmanpGVExJb19RYWtBS1MxZFhiZVYxOVdiTm5KaTNabmZIMTU3SHMxTVN6T2V4aG5obTF3N3BGY2drWXlBSkN5di1mYTJz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMHhod2FpRUM0UmJCSHRvSjJySzcxeFZFQVR3bFlCLUNQWDRPaDU1NmJFbE5VX180U1hIN0QxRnJNZTlIX3MwMDdfZmtGR19uMEtqNmg5d2JUV0t4RWQ2cGhxUWdlNVZVMkhCbEFMME1oSmROU0lrSGpsZmNqZy1mQ2htTzkxb3J5Z0RGUXd2TlZsd2d2YVM1emZkaXBESFlNQkstcWd3YS1ILS1vcS1nQnVibXdwazJMTk44eDM4cUxyd2FUX3ZhMUljeGJZX0RHalN1bC1fdGtLTW5HcDFHTURhejZOUdIB6wFBVV95cUxNU3lBX2VyYkt6dWRDNVFBT1dQYlRNOG1xUms5bS10WWZMMDh2ek03aTlZQ0ZlSHlocV9RQWZQSUZ1RTU5NmhlRW5ucUlUSGFRWUJ0MjJkVG1mNzhUX1NhR1FhN2R1eE9pdVliaFVyTzZWYlRYMk9QemNUWWhTTGJ6NVRGcm16dzRHOHZRWjJXaVBramUxa3oyNzNSOG1TdzJjWThNUFRNc1MwcHF0ZnZRajVfOTFiMFFZeFFVNjJnRU1jd2VNOG10MDBidXltZGJhbzVGRktESy1KMTBnby1GUmxEV19IeE9ybWkw?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMHhod2FpRUM0UmJCSHRvSjJySzcxeFZFQVR3bFlCLUNQWDRPaDU1NmJFbE5VX180U1hIN0QxRnJNZTlIX3MwMDdfZmtGR19uMEtqNmg5d2JUV0t4RWQ2cGhxUWdlNVZVMkhCbEFMME1oSmROU0lrSGpsZmNqZy1mQ2htTzkxb3J5Z0RGUXd2TlZsd2d2YVM1emZkaXBESFlNQkstcWd3YS1ILS1vcS1nQnVibXdwazJMTk44eDM4cUxyd2FUX3ZhMUljeGJZX0RHalN1bC1fdGtLTW5HcDFHTURhejZOUdIB6wFBVV95cUxNU3lBX2VyYkt6dWRDNVFBT1dQYlRNOG1xUms5bS10WWZMMDh2ek03aTlZQ0ZlSHlocV9RQWZQSUZ1RTU5NmhlRW5ucUlUSGFRWUJ0MjJkVG1mNzhUX1NhR1FhN2R1eE9pdVliaFVyTzZWYlRYMk9QemNUWWhTTGJ6NVRGcm16dzRHOHZRWjJXaVBramUxa3oyNzNSOG1TdzJjWThNUFRNc1MwcHF0ZnZRajVfOTFiMFFZeFFVNjJnRU1jd2VNOG10MDBidXltZGJhbzVGRktESy1KMTBnby1GUmxEV19IeE9ybWkw?oc=5",
       "source": "ANSA",
       "sourceHost": "ansa.it",
       "queryLabel": "Persone collegate",

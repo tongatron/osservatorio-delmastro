@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:14:40.467Z",
+  "generatedAt": "2026-12-19T22:28:55.046Z",
   "topic": {
     "title": "Osservatorio Caso Delmastro",
     "subtitle": "Articoli, spunti e riassunti sul caso Delmastro, i soci e la bisteccheria",
@@ -94,8 +94,8 @@
     ]
   },
   "window": {
-    "from": "2026-11-04T19:14:40.467Z",
-    "to": "2026-12-19T19:14:40.467Z",
+    "from": "2026-11-04T22:28:55.046Z",
+    "to": "2026-12-19T22:28:55.046Z",
     "days": 45
   },
   "sources": [
@@ -135,18 +135,13 @@
   "queries": [
     {
       "label": "Delmastro generale",
-      "fetchedArticles": 10,
-      "uniqueArticles": 5
+      "fetchedArticles": 12,
+      "uniqueArticles": 6
     },
     {
       "label": "Soci e societa'",
       "fetchedArticles": 5,
       "uniqueArticles": 2
-    },
-    {
-      "label": "Filone giudiziario",
-      "fetchedArticles": 2,
-      "uniqueArticles": 1
     },
     {
       "label": "Persone collegate",
@@ -156,6 +151,11 @@
     {
       "label": "Bisteccheria",
       "fetchedArticles": 2,
+      "uniqueArticles": 0
+    },
+    {
+      "label": "Filone giudiziario",
+      "fetchedArticles": 1,
       "uniqueArticles": 0
     }
   ],
@@ -359,12 +359,10 @@
       "googleNewsLink": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX0NvYThXZkcxTGtiM1E3SUpDMVBSUXZ6aWF0OFRTQzNJYjBZOGRNQXB3US01OW42WFVmb3VLc1JlcUM4eXJvR1VMdHpWYV9SMWt1V0FLaVFacTVsdkFUeVBiNU9DNGZFN3RDVlV1OGdUa0U0Zi1aWDdXUG04YlJ2RmZ0czM0b0lzWEtSNHcydUJWSER3UDBnZmRVc05xVURPVkgyaEFpR3pVUUtHeVFKcE1DeWNQOUJ1WkpoY0M1UlYtVWR5dmNSSkFnRU5VRHEzelRwUU5mZUNZMnZPTVFLaGhDUmw2QQ?oc=5",
       "source": "Affaritaliani",
       "sourceHost": "affaritaliani.it",
-      "queryLabel": "Filone giudiziario",
+      "queryLabel": "Delmastro generale",
       "matchedTerms": [
-        "intestazione fittizia di beni",
-        "antimafia",
-        "indagine Delmastro",
-        "pm Torino"
+        "Delmastro",
+        "Andrea Delmastro"
       ],
       "tags": [
         "altro"

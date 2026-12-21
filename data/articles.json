@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:38:40.586Z",
+  "generatedAt": "2026-12-21T07:03:48.526Z",
   "topic": {
     "title": "Osservatorio Caso Delmastro",
     "subtitle": "Articoli, spunti e riassunti sul caso Delmastro, i soci e la bisteccheria",
@@ -94,11 +94,15 @@
     ]
   },
   "window": {
-    "from": "2026-11-06T00:38:40.586Z",
-    "to": "2026-12-21T00:38:40.586Z",
+    "from": "2026-11-06T07:03:48.526Z",
+    "to": "2026-12-21T07:03:48.526Z",
     "days": 45
   },
   "sources": [
+    {
+      "label": "repubblica.it",
+      "articleCount": 2
+    },
     {
       "label": "affaritaliani.it",
       "articleCount": 1
@@ -126,17 +130,13 @@
     {
       "label": "adnkronos.com",
       "articleCount": 1
-    },
-    {
-      "label": "repubblica.it",
-      "articleCount": 1
     }
   ],
   "queries": [
     {
       "label": "Delmastro generale",
-      "fetchedArticles": 12,
-      "uniqueArticles": 6
+      "fetchedArticles": 14,
+      "uniqueArticles": 7
     },
     {
       "label": "Soci e societa'",
@@ -162,7 +162,7 @@
   "tagSummary": [
     {
       "tag": "altro",
-      "count": 8
+      "count": 9
     }
   ],
   "timeline": [
@@ -348,10 +348,30 @@
     },
     {
       "date": "2026-12-21",
-      "count": 0
+      "count": 1
     }
   ],
   "articles": [
+    {
+      "id": "repubblica.it__la repubblica__nuovi modelli satira corrado guzzanti trump delmastro donzelli__2026-12-21T06:41:00.000Z",
+      "title": "I nuovi modelli di satira di Corrado Guzzanti: \"Trump, Delmastro e Donzelli\"",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOG9sTmM0R210QlhpSFB6Ym10blhqT3pKSHNSQWI2NzJfMXVfWXNlNkRHWlZvUHlfeXVCRzktTXZHdlo2cFdRYXVSb0YwUXJYbF80QS1ITjJiVW5wY1paS3BoYWpQbDNvN3ZjeURJUGpRSVpzb2EyX2M5RGNnaHZ1bFRhdDZNd1JhdWdoWXEwV2RoMnhwV2h5NGJWbE5zSjFJWE52UERVYjgtOWJKM3Y0OGNtZk0teERoZjBpTGlSSHJiZGxXcDFPTl9SbndLVVpNVC1Lc1hvYmtEV0pVZnZN?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOG9sTmM0R210QlhpSFB6Ym10blhqT3pKSHNSQWI2NzJfMXVfWXNlNkRHWlZvUHlfeXVCRzktTXZHdlo2cFdRYXVSb0YwUXJYbF80QS1ITjJiVW5wY1paS3BoYWpQbDNvN3ZjeURJUGpRSVpzb2EyX2M5RGNnaHZ1bFRhdDZNd1JhdWdoWXEwV2RoMnhwV2h5NGJWbE5zSjFJWE52UERVYjgtOWJKM3Y0OGNtZk0teERoZjBpTGlSSHJiZGxXcDFPTl9SbndLVVpNVC1Lc1hvYmtEV0pVZnZN?oc=5",
+      "source": "la Repubblica",
+      "sourceHost": "repubblica.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-12-21T06:41:00.000Z",
+      "excerpt": "I nuovi modelli di satira di Corrado Guzzanti: \"Trump, Delmastro e Donzelli\"",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
     {
       "id": "affaritaliani.it__affaritaliani__rissa sfiorata senato anche delmastro atreju attacca m5s non hanno faccia aprire bocca video__2026-12-11T16:44:42.000Z",
       "title": "Rissa sfiorata in Senato, anche Delmastro ad Atreju attacca il M5S: \"Non hanno la faccia per aprire bocca\". VIDEO",

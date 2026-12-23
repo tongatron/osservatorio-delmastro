@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:44:56.547Z",
+  "generatedAt": "2026-12-23T15:39:49.332Z",
   "topic": {
     "title": "Osservatorio Caso Delmastro",
     "subtitle": "Articoli, spunti e riassunti sul caso Delmastro, i soci e la bisteccheria",
@@ -94,8 +94,8 @@
     ]
   },
   "window": {
-    "from": "2026-11-08T07:44:56.547Z",
-    "to": "2026-12-23T07:44:56.547Z",
+    "from": "2026-11-08T15:39:49.332Z",
+    "to": "2026-12-23T15:39:49.332Z",
     "days": 45
   },
   "sources": [
@@ -104,11 +104,11 @@
       "articleCount": 3
     },
     {
-      "label": "newsbiella.it",
-      "articleCount": 1
+      "label": "affaritaliani.it",
+      "articleCount": 2
     },
     {
-      "label": "affaritaliani.it",
+      "label": "newsbiella.it",
       "articleCount": 1
     },
     {
@@ -139,12 +139,12 @@
   "queries": [
     {
       "label": "Delmastro generale",
-      "fetchedArticles": 16,
-      "uniqueArticles": 8
+      "fetchedArticles": 18,
+      "uniqueArticles": 9
     },
     {
       "label": "Soci e societa'",
-      "fetchedArticles": 7,
+      "fetchedArticles": 8,
       "uniqueArticles": 3
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "label": "Filone giudiziario",
-      "fetchedArticles": 1,
+      "fetchedArticles": 2,
       "uniqueArticles": 0
     }
   ],
@@ -170,6 +170,10 @@
     },
     {
       "tag": "politica",
+      "count": 2
+    },
+    {
+      "tag": "societa'",
       "count": 1
     },
     {
@@ -360,10 +364,31 @@
     },
     {
       "date": "2026-12-23",
-      "count": 0
+      "count": 1
     }
   ],
   "articles": [
+    {
+      "id": "affaritaliani.it__affaritaliani__delmastro caso cospito liquidazione affari immobiliari non decollano chiude societa dell ex sottosegretario__2026-12-23T07:50:08.000Z",
+      "title": "Delmastro, dal caso Cospito alla liquidazione: gli affari immobiliari non decollano, chiude la società dell'ex sottosegretario",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVElOLUI1amQyeFBmbjM2X2Y3OE9aR2xqR0NKdWRYSVFmdTk2NlFlV3RRQ3RWNUVZZS1YclRnclRpb284RTNFYlNhUmNvTGQtdE5tcWZTYThURjhWQUw5NjNzbnFKRW5jcDR6bDZNMzNIek5feFRLQzFaNkVucXo1VDFMNklDWmh6NDNsRWxoX3BIeE5NeDU2dkU4LV9XVGVtQ0k0eUhZa2VIWjFnc2tSV012S3pnallOT2NrLUlBcGVnR1d1ZHB1cEhLYy1IeXczRC0wNWFlUFFJU3NrdVpQQldBVV9Ub1o0TjRfbGtuOW8xMGZQV2FuNg?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVElOLUI1amQyeFBmbjM2X2Y3OE9aR2xqR0NKdWRYSVFmdTk2NlFlV3RRQ3RWNUVZZS1YclRnclRpb284RTNFYlNhUmNvTGQtdE5tcWZTYThURjhWQUw5NjNzbnFKRW5jcDR6bDZNMzNIek5feFRLQzFaNkVucXo1VDFMNklDWmh6NDNsRWxoX3BIeE5NeDU2dkU4LV9XVGVtQ0k0eUhZa2VIWjFnc2tSV012S3pnallOT2NrLUlBcGVnR1d1ZHB1cEhLYy1IeXczRC0wNWFlUFFJU3NrdVpQQldBVV9Ub1o0TjRfbGtuOW8xMGZQV2FuNg?oc=5",
+      "source": "Affaritaliani",
+      "sourceHost": "affaritaliani.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "politica",
+        "societa'"
+      ],
+      "publishedAt": "2026-12-23T07:50:08.000Z",
+      "excerpt": "Delmastro, dal caso Cospito alla liquidazione: gli affari immobiliari non decollano, chiude la società dell'ex sottosegretario",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
     {
       "id": "newsbiella.it__newsbiella.it__cristiano franceschini fdi natale valori identita speranza__2026-12-22T06:00:00.000Z",
       "title": "Cristiano Franceschini (FdI): \"Un Natale di valori, identità e speranza\"",

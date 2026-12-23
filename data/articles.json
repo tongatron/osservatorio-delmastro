@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:30:54.109Z",
+  "generatedAt": "2026-12-23T01:11:50.357Z",
   "topic": {
     "title": "Osservatorio Caso Delmastro",
     "subtitle": "Articoli, spunti e riassunti sul caso Delmastro, i soci e la bisteccheria",
@@ -94,18 +94,90 @@
     ]
   },
   "window": {
-    "from": "2026-11-07T20:30:54.109Z",
-    "to": "2026-12-22T20:30:54.109Z",
+    "from": "2026-11-08T01:11:50.357Z",
+    "to": "2026-12-23T01:11:50.357Z",
     "days": 45
   },
-  "sources": [],
-  "queries": [],
-  "tagSummary": [],
-  "timeline": [
+  "sources": [
     {
-      "date": "2026-11-07",
-      "count": 0
+      "label": "repubblica.it",
+      "articleCount": 3
     },
+    {
+      "label": "newsbiella.it",
+      "articleCount": 1
+    },
+    {
+      "label": "affaritaliani.it",
+      "articleCount": 1
+    },
+    {
+      "label": "fanpage.it",
+      "articleCount": 1
+    },
+    {
+      "label": "huffingtonpost.it",
+      "articleCount": 1
+    },
+    {
+      "label": "ilfattoquotidiano.it",
+      "articleCount": 1
+    },
+    {
+      "label": "corriere.it",
+      "articleCount": 1
+    },
+    {
+      "label": "quotidiano.net",
+      "articleCount": 1
+    },
+    {
+      "label": "adnkronos.com",
+      "articleCount": 1
+    }
+  ],
+  "queries": [
+    {
+      "label": "Delmastro generale",
+      "fetchedArticles": 16,
+      "uniqueArticles": 8
+    },
+    {
+      "label": "Soci e societa'",
+      "fetchedArticles": 7,
+      "uniqueArticles": 3
+    },
+    {
+      "label": "Persone collegate",
+      "fetchedArticles": 4,
+      "uniqueArticles": 0
+    },
+    {
+      "label": "Bisteccheria",
+      "fetchedArticles": 2,
+      "uniqueArticles": 0
+    },
+    {
+      "label": "Filone giudiziario",
+      "fetchedArticles": 1,
+      "uniqueArticles": 0
+    }
+  ],
+  "tagSummary": [
+    {
+      "tag": "altro",
+      "count": 10
+    },
+    {
+      "tag": "politica",
+      "count": 1
+    },
+    {
+      "tag": "territorio",
+      "count": 1
+    }
+  ],
+  "timeline": [
     {
       "date": "2026-11-08",
       "count": 0
@@ -140,7 +212,7 @@
     },
     {
       "date": "2026-11-16",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-11-17",
@@ -160,11 +232,11 @@
     },
     {
       "date": "2026-11-21",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-11-22",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-11-23",
@@ -180,7 +252,7 @@
     },
     {
       "date": "2026-11-26",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-11-27",
@@ -208,7 +280,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-12-04",
@@ -224,7 +296,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-12-08",
@@ -240,7 +312,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-12-12",
@@ -280,12 +352,253 @@
     },
     {
       "date": "2026-12-21",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-12-22",
+      "count": 1
+    },
+    {
+      "date": "2026-12-23",
       "count": 0
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "newsbiella.it__newsbiella.it__cristiano franceschini fdi natale valori identita speranza__2026-12-22T06:00:00.000Z",
+      "title": "Cristiano Franceschini (FdI): \"Un Natale di valori, identità e speranza\"",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQby00M0hoaGlUaFBfY1JqbGtHbW9kd0ItTkFZTkFGSFRRdnc4MnZ3T0lUS3FBbDV6ZEltb3FsWUxEbnZ1VlhhVHh2T0gwbEZHQnpXVnh4dmI4ZWIxWThNSWY4akg5UlZYR2RjcVVCaVJINnV2QlN3cUVROWExMERZVTRJdG5vS3BxZGdFQVpEc1NaOTNEUV8zNGlnZ0g3ZlkyT3lEMjlQWkRMYnY5VkQ2Y3Q0cXI1S2o5dGlkeDlMUkZuaUlKVHRPc0ppVVVpYlZlWTU0bTFiMzg0M3lzWTE1QkttYXhmWGZMaTZ5cVF30gHgAUFVX3lxTE5zTEJZTElmOGh0ZFVpWVBVQXg2a0NJeWFsY2pubko0RExveWtCVjZGcUQwV05pdWQxaWwybW5UN1lWTDJzQW5FMjVPeXRlZ2RfYVlKZ09zYm5hd0tTSU5LdXhFY1dpejR0dUlrOXQ2Vk5YUWp0TXNDREdmR1R2TUo1UHdOQkpLN0lOVk1SSGhqTEtIX21qU0VjZ2ZfQzVaTU9vV3BqdG1fNE0zaEFjbjhfcDVDaEk4cVpqLVhKZVgtTEx1XzNBZ1VfeXVTaFhScEZDV0lPeHZDTGpaZE1VdU9l?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQby00M0hoaGlUaFBfY1JqbGtHbW9kd0ItTkFZTkFGSFRRdnc4MnZ3T0lUS3FBbDV6ZEltb3FsWUxEbnZ1VlhhVHh2T0gwbEZHQnpXVnh4dmI4ZWIxWThNSWY4akg5UlZYR2RjcVVCaVJINnV2QlN3cUVROWExMERZVTRJdG5vS3BxZGdFQVpEc1NaOTNEUV8zNGlnZ0g3ZlkyT3lEMjlQWkRMYnY5VkQ2Y3Q0cXI1S2o5dGlkeDlMUkZuaUlKVHRPc0ppVVVpYlZlWTU0bTFiMzg0M3lzWTE1QkttYXhmWGZMaTZ5cVF30gHgAUFVX3lxTE5zTEJZTElmOGh0ZFVpWVBVQXg2a0NJeWFsY2pubko0RExveWtCVjZGcUQwV05pdWQxaWwybW5UN1lWTDJzQW5FMjVPeXRlZ2RfYVlKZ09zYm5hd0tTSU5LdXhFY1dpejR0dUlrOXQ2Vk5YUWp0TXNDREdmR1R2TUo1UHdOQkpLN0lOVk1SSGhqTEtIX21qU0VjZ2ZfQzVaTU9vV3BqdG1fNE0zaEFjbjhfcDVDaEk4cVpqLVhKZVgtTEx1XzNBZ1VfeXVTaFhScEZDV0lPeHZDTGpaZE1VdU9l?oc=5",
+      "source": "Newsbiella.it",
+      "sourceHost": "newsbiella.it",
+      "queryLabel": "Soci e societa'",
+      "matchedTerms": [
+        "Caroccia",
+        "Cristiano Franceschini",
+        "Davide Zappalà",
+        "soci Delmastro",
+        "soci bisteccheria",
+        "srl",
+        "clan Senese"
+      ],
+      "tags": [
+        "politica",
+        "territorio"
+      ],
+      "publishedAt": "2026-12-22T06:00:00.000Z",
+      "excerpt": "Cristiano Franceschini (FdI): \"Un Natale di valori, identità e speranza\"",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "repubblica.it__la repubblica__nuovi modelli satira corrado guzzanti trump delmastro donzelli ce n lavorare__2026-12-21T06:41:00.000Z",
+      "title": "I nuovi modelli di satira di Corrado Guzzanti: \"Su Trump, Delmastro e Donzelli ce n'è da lavorare\"",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOG9sTmM0R210QlhpSFB6Ym10blhqT3pKSHNSQWI2NzJfMXVfWXNlNkRHWlZvUHlfeXVCRzktTXZHdlo2cFdRYXVSb0YwUXJYbF80QS1ITjJiVW5wY1paS3BoYWpQbDNvN3ZjeURJUGpRSVpzb2EyX2M5RGNnaHZ1bFRhdDZNd1JhdWdoWXEwV2RoMnhwV2h5NGJWbE5zSjFJWE52UERVYjgtOWJKM3Y0OGNtZk0teERoZjBpTGlSSHJiZGxXcDFPTl9SbndLVVpNVC1Lc1hvYmtEV0pVZnZN?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOG9sTmM0R210QlhpSFB6Ym10blhqT3pKSHNSQWI2NzJfMXVfWXNlNkRHWlZvUHlfeXVCRzktTXZHdlo2cFdRYXVSb0YwUXJYbF80QS1ITjJiVW5wY1paS3BoYWpQbDNvN3ZjeURJUGpRSVpzb2EyX2M5RGNnaHZ1bFRhdDZNd1JhdWdoWXEwV2RoMnhwV2h5NGJWbE5zSjFJWE52UERVYjgtOWJKM3Y0OGNtZk0teERoZjBpTGlSSHJiZGxXcDFPTl9SbndLVVpNVC1Lc1hvYmtEV0pVZnZN?oc=5",
+      "source": "la Repubblica",
+      "sourceHost": "repubblica.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-12-21T06:41:00.000Z",
+      "excerpt": "I nuovi modelli di satira di Corrado Guzzanti: \"Su Trump, Delmastro e Donzelli ce n'è da lavorare\"",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "repubblica.it__la repubblica__corrado guzzanti s new approaches to satire there s plenty of material to work with on trump delmastro and donzelli__2026-12-21T06:41:00.000Z",
+      "title": "Corrado Guzzanti’s new approaches to satire: “There’s plenty of material to work with on Trump, Delmastro and Donzelli”",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZUd4azVndno2dUc5dEVfODh2TGowSUdrMjh4MG5HWTA4blV1TFR1NjVlS2JLOE1TN21fMDlwMkJOSGZrbFhDOW1Lc0ZaUDhOVF9KdlNLZXJPZmJnLTNVeUI3VGNhX3NGNjZkNXhYRTBnR2E1VzN4NGFKaVBVajI3UEhWb21FTGU2eWsydDZNaE85Y2NHX1dVamxaeENvcl9fYk9telVrbUVmNThxVm9UZ0doNlp5c2hOQ3Roa1JhSzFsdHVuaXp1bGtyTFAtaDNKRmpGS0hyTExBSGFHTWx6VA?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZUd4azVndno2dUc5dEVfODh2TGowSUdrMjh4MG5HWTA4blV1TFR1NjVlS2JLOE1TN21fMDlwMkJOSGZrbFhDOW1Lc0ZaUDhOVF9KdlNLZXJPZmJnLTNVeUI3VGNhX3NGNjZkNXhYRTBnR2E1VzN4NGFKaVBVajI3UEhWb21FTGU2eWsydDZNaE85Y2NHX1dVamxaeENvcl9fYk9telVrbUVmNThxVm9UZ0doNlp5c2hOQ3Roa1JhSzFsdHVuaXp1bGtyTFAtaDNKRmpGS0hyTExBSGFHTWx6VA?oc=5",
+      "source": "la Repubblica",
+      "sourceHost": "repubblica.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-12-21T06:41:00.000Z",
+      "excerpt": "Corrado Guzzanti’s new approaches to satire: “There’s plenty of material to work with on Trump, Delmastro and Donzelli”",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "affaritaliani.it__affaritaliani__rissa sfiorata senato anche delmastro atreju attacca m5s non hanno faccia aprire bocca video__2026-12-11T16:44:42.000Z",
+      "title": "Rissa sfiorata in Senato, anche Delmastro ad Atreju attacca il M5S: \"Non hanno la faccia per aprire bocca\". VIDEO",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX0NvYThXZkcxTGtiM1E3SUpDMVBSUXZ6aWF0OFRTQzNJYjBZOGRNQXB3US01OW42WFVmb3VLc1JlcUM4eXJvR1VMdHpWYV9SMWt1V0FLaVFacTVsdkFUeVBiNU9DNGZFN3RDVlV1OGdUa0U0Zi1aWDdXUG04YlJ2RmZ0czM0b0lzWEtSNHcydUJWSER3UDBnZmRVc05xVURPVkgyaEFpR3pVUUtHeVFKcE1DeWNQOUJ1WkpoY0M1UlYtVWR5dmNSSkFnRU5VRHEzelRwUU5mZUNZMnZPTVFLaGhDUmw2QQ?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX0NvYThXZkcxTGtiM1E3SUpDMVBSUXZ6aWF0OFRTQzNJYjBZOGRNQXB3US01OW42WFVmb3VLc1JlcUM4eXJvR1VMdHpWYV9SMWt1V0FLaVFacTVsdkFUeVBiNU9DNGZFN3RDVlV1OGdUa0U0Zi1aWDdXUG04YlJ2RmZ0czM0b0lzWEtSNHcydUJWSER3UDBnZmRVc05xVURPVkgyaEFpR3pVUUtHeVFKcE1DeWNQOUJ1WkpoY0M1UlYtVWR5dmNSSkFnRU5VRHEzelRwUU5mZUNZMnZPTVFLaGhDUmw2QQ?oc=5",
+      "source": "Affaritaliani",
+      "sourceHost": "affaritaliani.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-12-11T16:44:42.000Z",
+      "excerpt": "Rissa sfiorata in Senato, anche Delmastro ad Atreju attacca il M5S: \"Non hanno la faccia per aprire bocca\". VIDEO",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "fanpage.it__fanpage__delmastro stop borse studio studenti indagati io parlamento condannato diverso__2026-12-07T08:00:00.000Z",
+      "title": "Delmastro: \"Stop borse di studio per studenti indagati. Io in parlamento da condannato? È diverso\"",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUZRZk0wSFhpV240N2pRaTdjS2FsNU9OY1BGSGhDSEJMYndJV1QyTlJrOWxmbHN6c0ZrbGFkVzJSUWZNSGw5R2F0YnBmRHVTdjJqckt1ZVdreV8xdldaYVhzalhMVXZ3X3diYWMwTXVwWGpTT3gwTW5iN1ZDQUI1MGhKQlZncGlHbHJJWFZqbzlQUDdwRGp3UnNOZklicUd2ZHdtT0gxdXF0a2lsTjhZdG8tNGN5TWlTWGFXTk5KZEl5UjNP?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUZRZk0wSFhpV240N2pRaTdjS2FsNU9OY1BGSGhDSEJMYndJV1QyTlJrOWxmbHN6c0ZrbGFkVzJSUWZNSGw5R2F0YnBmRHVTdjJqckt1ZVdreV8xdldaYVhzalhMVXZ3X3diYWMwTXVwWGpTT3gwTW5iN1ZDQUI1MGhKQlZncGlHbHJJWFZqbzlQUDdwRGp3UnNOZklicUd2ZHdtT0gxdXF0a2lsTjhZdG8tNGN5TWlTWGFXTk5KZEl5UjNP?oc=5",
+      "source": "Fanpage",
+      "sourceHost": "fanpage.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "excerpt": "Delmastro: \"Stop borse di studio per studenti indagati. Io in parlamento da condannato? È diverso\"",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "huffingtonpost.it__huffpost italia__che fine ha fatto giustizia atreju dopo referendum nordio parla migranti delmastro presenta libri__2026-12-03T08:00:00.000Z",
+      "title": "Che fine ha fatto la giustizia ad Atreju? Dopo il referendum, Nordio parla di migranti, Delmastro presenta libri",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONGFaU2paM3djNEtLdkxjZXdQZXJYZTFLWFE4WVpLTFIyYmdFVnp3S3pjaUREb2ZkZmY2elJwRm16Z21wWnAybF9qS0MyUjl1TmZjTFEtNjVnMXpBZlFma3dBZExVekpRTVJXaDZZOVBMd25za2tFTG1rVjlvRGZ6bXRLcVAxWFdIMXpNMDNVSHQ4VURtWk41ZVA0UHNEanhiSVIxRE9jNGtDcmYzY2wteC1QV1Ezdnhpb1hzc3Y0eTZlWEZTRVY5T19mOGQ1OEhEZ2FvNFNDaktVOXF3UXhsOHN4UDdpWjBsNEFPSXJOUURiVWtOTXNHclpFSnQtc3IxdC1TZA?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONGFaU2paM3djNEtLdkxjZXdQZXJYZTFLWFE4WVpLTFIyYmdFVnp3S3pjaUREb2ZkZmY2elJwRm16Z21wWnAybF9qS0MyUjl1TmZjTFEtNjVnMXpBZlFma3dBZExVekpRTVJXaDZZOVBMd25za2tFTG1rVjlvRGZ6bXRLcVAxWFdIMXpNMDNVSHQ4VURtWk41ZVA0UHNEanhiSVIxRE9jNGtDcmYzY2wteC1QV1Ezdnhpb1hzc3Y0eTZlWEZTRVY5T19mOGQ1OEhEZ2FvNFNDaktVOXF3UXhsOHN4UDdpWjBsNEFPSXJOUURiVWtOTXNHclpFSnQtc3IxdC1TZA?oc=5",
+      "source": "HuffPost Italia",
+      "sourceHost": "huffingtonpost.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "excerpt": "Che fine ha fatto la giustizia ad Atreju? Dopo il referendum, Nordio parla di migranti, Delmastro presenta libri",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "ilfattoquotidiano.it__il fatto quotidiano__stop borse studio studenti indagati docenti presidi contro proposta delmastro__2026-11-26T08:00:00.000Z",
+      "title": "Stop alle borse di studio per gli studenti indagati: docenti e presidi contro la proposta di Delmastro",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMnZRWmZMc0c3dVNiMVloZWpXUlpFa1NTNHRRbkN6NHZKQktoVG5seGduLUtxTmUzTkFtWjdfblJfdTZ2b3lWN1g3dXUyX0dVdm9yZGtscUZvWlY5bGl4U2d3d0JKUHAxUmRobl9KRXZaeGR5M1Nuek56NjQ2OHdWV1JQVGdfMlI0NHhoX1JQYVdJZzE3REw4dnh2RVQ2OXBFc0FybUZvalJtZl95VzlCMA?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMnZRWmZMc0c3dVNiMVloZWpXUlpFa1NTNHRRbkN6NHZKQktoVG5seGduLUtxTmUzTkFtWjdfblJfdTZ2b3lWN1g3dXUyX0dVdm9yZGtscUZvWlY5bGl4U2d3d0JKUHAxUmRobl9KRXZaeGR5M1Nuek56NjQ2OHdWV1JQVGdfMlI0NHhoX1JQYVdJZzE3REw4dnh2RVQ2OXBFc0FybUZvalJtZl95VzlCMA?oc=5",
+      "source": "Il Fatto Quotidiano",
+      "sourceHost": "ilfattoquotidiano.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "excerpt": "Stop alle borse di studio per gli studenti indagati: docenti e presidi contro la proposta di Delmastro",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "corriere.it__corriere della sera__delmastro via borse studio ragazzi indagati ira dell opposizione__2026-11-22T08:00:00.000Z",
+      "title": "Delmastro: via le borse di studio ai ragazzi indagati. Ira dell'opposizione",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUXk4eXpaUVBxLURFVmtSbGJDQVUyVEdnREdmM01WNHB6Ml9sTDc4Zmc1YlRtUlpQb0J2d24yajUzSm5SSGlkLVRSRmN4UWdyTXpucGFFUFQ4Y05jSW5uMERfalNBWloxWkY3dElIRlpYRzB5U2F4TDY5NENfbk9RSGxTbkx1ejE1T0FlOGJpQVFKdVJoXzdYN0todXpqbExFMG85bUk2VWZvTFQwQ2RaSUlNbG1qMjh6bzhXVzNJaGItU3AxblBkT2RhSVNnbnBjWUhEOXQtQkZUTlpYYzdtdFFzRGctYUtzR3p1VHNLQm9iMU5GamNR0gH8AUFVX3lxTE43ZS1oZ3ViNVl3cC1LNERkR0R2Wm9aWW56TnRrRm9GbGxRODA4TTU1R1luY1ZUQzktdWJtQ3RhTTNMUTF3VkIzalY5enVOZWlSakQ0VDhqel9sY2ZQYVFSZUFnYXJiZ1dCRDB6QThIblRtZXRKNVNNWWJnT3pWdDg3S1EzUEhya25KZlVMdV9VWUEyQ01DWXJJQk43SkVDQi16TnFJb2kwNWVmeW9OdWUwblhjZHl1RzlySnRWRlBmY0F0clIyeXBZY2JBWkZPNmxPZmhuREtEM0hmNWQzdGpXbXhqcVplYm5vWUJlVElIRzlFSjdtc0JpWmNfLQ?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUXk4eXpaUVBxLURFVmtSbGJDQVUyVEdnREdmM01WNHB6Ml9sTDc4Zmc1YlRtUlpQb0J2d24yajUzSm5SSGlkLVRSRmN4UWdyTXpucGFFUFQ4Y05jSW5uMERfalNBWloxWkY3dElIRlpYRzB5U2F4TDY5NENfbk9RSGxTbkx1ejE1T0FlOGJpQVFKdVJoXzdYN0todXpqbExFMG85bUk2VWZvTFQwQ2RaSUlNbG1qMjh6bzhXVzNJaGItU3AxblBkT2RhSVNnbnBjWUhEOXQtQkZUTlpYYzdtdFFzRGctYUtzR3p1VHNLQm9iMU5GamNR0gH8AUFVX3lxTE43ZS1oZ3ViNVl3cC1LNERkR0R2Wm9aWW56TnRrRm9GbGxRODA4TTU1R1luY1ZUQzktdWJtQ3RhTTNMUTF3VkIzalY5enVOZWlSakQ0VDhqel9sY2ZQYVFSZUFnYXJiZ1dCRDB6QThIblRtZXRKNVNNWWJnT3pWdDg3S1EzUEhya25KZlVMdV9VWUEyQ01DWXJJQk43SkVDQi16TnFJb2kwNWVmeW9OdWUwblhjZHl1RzlySnRWRlBmY0F0clIyeXBZY2JBWkZPNmxPZmhuREtEM0hmNWQzdGpXbXhqcVplYm5vWUJlVElIRzlFSjdtc0JpWmNfLQ?oc=5",
+      "source": "Corriere della Sera",
+      "sourceHost": "corriere.it",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-11-22T08:00:00.000Z",
+      "excerpt": "Delmastro: via le borse di studio ai ragazzi indagati. Ira dell'opposizione",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "quotidiano.net__quotidiano nazionale__stop borse studio giovani indagati violenze proteste scontro sugli emendamenti delmastro__2026-11-21T08:00:00.000Z",
+      "title": "Stop alle borse di studio per i giovani indagati per violenze e proteste. È scontro sugli emendamenti di Delmastro",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ2dRdHk5NjZnaXF0UWNRdnZXRDN3QWpTQXY4NUlwNXNCRnMtaXNqOVNkamYzT2FqX2w5d0NjWXJVcXQ2VU1YQmZncXVGelh0aGxfRmg2Yl9vWWpkNVQ2OWdSb0FCM19FZF9oTzNnajRCT3VrdmVVLWpoOVowQjU2cFhqTXJFUlkzeTI5eWg2ajBDUEVJNVpBYm5HUjlWUWRRSDFHSWhYbE1oQzg?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ2dRdHk5NjZnaXF0UWNRdnZXRDN3QWpTQXY4NUlwNXNCRnMtaXNqOVNkamYzT2FqX2w5d0NjWXJVcXQ2VU1YQmZncXVGelh0aGxfRmg2Yl9vWWpkNVQ2OWdSb0FCM19FZF9oTzNnajRCT3VrdmVVLWpoOVowQjU2cFhqTXJFUlkzeTI5eWg2ajBDUEVJNVpBYm5HUjlWUWRRSDFHSWhYbE1oQzg?oc=5",
+      "source": "Quotidiano Nazionale",
+      "sourceHost": "quotidiano.net",
+      "queryLabel": "Delmastro generale",
+      "matchedTerms": [
+        "Delmastro",
+        "Andrea Delmastro"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "excerpt": "Stop alle borse di studio per i giovani indagati per violenze e proteste. È scontro sugli emendamenti di Delmastro",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "adnkronos.com__adnkronos__clan senese carcere duro michele o pazz disposto 41bis__2026-11-21T08:00:00.000Z",
+      "title": "Clan Senese, carcere duro per Michele ‘O’ Pazz’: disposto il 41bis",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUZCU1dOd1hmUjVoMDJFQTFtNC0wcWdzVEVHay1tRUNOdVNlQUlDNzlIMkNlaGlQeC1KNEk0RkNBRVVoZEFpVmhZMFM0TUQ0S0VyR2EtRUFtaUh3ZVhHeWRsSXZDc29fRWFiRUliX2c5MUp4TjZaY0QxbDV3OENRQzNTWkhBM3pDSlRnZ3NTU2FaUQ?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUZCU1dOd1hmUjVoMDJFQTFtNC0wcWdzVEVHay1tRUNOdVNlQUlDNzlIMkNlaGlQeC1KNEk0RkNBRVVoZEFpVmhZMFM0TUQ0S0VyR2EtRUFtaUh3ZVhHeWRsSXZDc29fRWFiRUliX2c5MUp4TjZaY0QxbDV3OENRQzNTWkhBM3pDSlRnZ3NTU2FaUQ?oc=5",
+      "source": "Adnkronos",
+      "sourceHost": "adnkronos.com",
+      "queryLabel": "Soci e societa'",
+      "matchedTerms": [
+        "Caroccia",
+        "Cristiano Franceschini",
+        "Davide Zappalà",
+        "soci Delmastro",
+        "soci bisteccheria",
+        "srl",
+        "clan Senese"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "excerpt": "Clan Senese, carcere duro per Michele ‘O’ Pazz’: disposto il 41bis",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    },
+    {
+      "id": "repubblica.it__la repubblica__occhi ghiaccio bomba sotto casa l ombra clan senese dietro l ordigno san basilio__2026-11-16T08:00:00.000Z",
+      "title": "«Occhi di Ghiaccio» e la bomba sotto casa: l'ombra del clan Senese dietro l’ordigno di San Basilio",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnIycXZ2UktpZkVqOERxTVBHTHN0UjVSa0JPTEFtR0RrbWlFTXppUURLaTQtVHlZVndXbDl1VzFjSG1VbHZwYlFBeTYxcjlhZkVSWHhSV1Z0RDJvbk01WnVZVTljbE82VVBkNW9kbThEVlFoY09nMkdKOEZ4X2tWRFBVN09OamxFY3dNYXBjQXlDcDJfTkJjMURoWU9LSGoxX3ZaeDRqcG9LODE2eEE?oc=5",
+      "googleNewsLink": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnIycXZ2UktpZkVqOERxTVBHTHN0UjVSa0JPTEFtR0RrbWlFTXppUURLaTQtVHlZVndXbDl1VzFjSG1VbHZwYlFBeTYxcjlhZkVSWHhSV1Z0RDJvbk01WnVZVTljbE82VVBkNW9kbThEVlFoY09nMkdKOEZ4X2tWRFBVN09OamxFY3dNYXBjQXlDcDJfTkJjMURoWU9LSGoxX3ZaeDRqcG9LODE2eEE?oc=5",
+      "source": "la Repubblica",
+      "sourceHost": "repubblica.it",
+      "queryLabel": "Soci e societa'",
+      "matchedTerms": [
+        "Caroccia",
+        "Cristiano Franceschini",
+        "Davide Zappalà",
+        "soci Delmastro",
+        "soci bisteccheria",
+        "srl",
+        "clan Senese"
+      ],
+      "tags": [
+        "altro"
+      ],
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "excerpt": "«Occhi di Ghiaccio» e la bomba sotto casa: l'ombra del clan Senese dietro l’ordigno di San Basilio",
+      "originalLink": null,
+      "decoderError": "Google News decoder response missing garturlres"
+    }
+  ]
 }

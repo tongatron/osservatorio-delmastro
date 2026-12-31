@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:05:21.228Z",
+  "generatedAt": "2026-12-31T20:06:56.625Z",
   "topic": {
     "title": "Osservatorio Caso Delmastro",
     "subtitle": "Articoli, spunti e riassunti sul caso Delmastro, i soci e la bisteccheria",
@@ -94,15 +94,11 @@
     ]
   },
   "window": {
-    "from": "2026-11-16T12:05:21.228Z",
-    "to": "2026-12-31T12:05:21.228Z",
+    "from": "2026-11-16T20:06:56.625Z",
+    "to": "2026-12-31T20:06:56.625Z",
     "days": 45
   },
   "sources": [
-    {
-      "label": "affaritaliani.it",
-      "articleCount": 2
-    },
     {
       "label": "repubblica.it",
       "articleCount": 2
@@ -143,23 +139,18 @@
   "queries": [
     {
       "label": "Delmastro generale",
-      "fetchedArticles": 20,
-      "uniqueArticles": 10
+      "fetchedArticles": 16,
+      "uniqueArticles": 8
+    },
+    {
+      "label": "Bisteccheria",
+      "fetchedArticles": 4,
+      "uniqueArticles": 1
     },
     {
       "label": "Soci e societa'",
       "fetchedArticles": 4,
       "uniqueArticles": 1
-    },
-    {
-      "label": "Filone giudiziario",
-      "fetchedArticles": 3,
-      "uniqueArticles": 1
-    },
-    {
-      "label": "Bisteccheria",
-      "fetchedArticles": 3,
-      "uniqueArticles": 0
     },
     {
       "label": "Persone collegate",
@@ -170,18 +161,10 @@
   "tagSummary": [
     {
       "tag": "altro",
-      "count": 10
+      "count": 9
     },
     {
       "tag": "bisteccheria",
-      "count": 1
-    },
-    {
-      "tag": "politica",
-      "count": 1
-    },
-    {
-      "tag": "societa'",
       "count": 1
     }
   ],
@@ -288,7 +271,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-12",
@@ -336,7 +319,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-24",
@@ -413,27 +396,6 @@
       "decoderError": "Google News decoder response missing garturlres"
     },
     {
-      "id": "affaritaliani.it__affaritaliani__delmastro caso cospito liquidazione affari immobiliari non decollano chiude societa dell ex sottosegretario__2026-12-23T07:50:08.000Z",
-      "title": "Delmastro, dal caso Cospito alla liquidazione: gli affari immobiliari non decollano, chiude la società dell'ex sottosegretario",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVElOLUI1amQyeFBmbjM2X2Y3OE9aR2xqR0NKdWRYSVFmdTk2NlFlV3RRQ3RWNUVZZS1YclRnclRpb284RTNFYlNhUmNvTGQtdE5tcWZTYThURjhWQUw5NjNzbnFKRW5jcDR6bDZNMzNIek5feFRLQzFaNkVucXo1VDFMNklDWmh6NDNsRWxoX3BIeE5NeDU2dkU4LV9XVGVtQ0k0eUhZa2VIWjFnc2tSV012S3pnallOT2NrLUlBcGVnR1d1ZHB1cEhLYy1IeXczRC0wNWFlUFFJU3NrdVpQQldBVV9Ub1o0TjRfbGtuOW8xMGZQV2FuNg?oc=5",
-      "googleNewsLink": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVElOLUI1amQyeFBmbjM2X2Y3OE9aR2xqR0NKdWRYSVFmdTk2NlFlV3RRQ3RWNUVZZS1YclRnclRpb284RTNFYlNhUmNvTGQtdE5tcWZTYThURjhWQUw5NjNzbnFKRW5jcDR6bDZNMzNIek5feFRLQzFaNkVucXo1VDFMNklDWmh6NDNsRWxoX3BIeE5NeDU2dkU4LV9XVGVtQ0k0eUhZa2VIWjFnc2tSV012S3pnallOT2NrLUlBcGVnR1d1ZHB1cEhLYy1IeXczRC0wNWFlUFFJU3NrdVpQQldBVV9Ub1o0TjRfbGtuOW8xMGZQV2FuNg?oc=5",
-      "source": "Affaritaliani",
-      "sourceHost": "affaritaliani.it",
-      "queryLabel": "Delmastro generale",
-      "matchedTerms": [
-        "Delmastro",
-        "Andrea Delmastro"
-      ],
-      "tags": [
-        "politica",
-        "societa'"
-      ],
-      "publishedAt": "2026-12-23T07:50:08.000Z",
-      "excerpt": "Delmastro, dal caso Cospito alla liquidazione: gli affari immobiliari non decollano, chiude la società dell'ex sottosegretario",
-      "originalLink": null,
-      "decoderError": "Google News decoder response missing garturlres"
-    },
-    {
       "id": "repubblica.it__la repubblica__nuovi modelli satira corrado guzzanti trump delmastro donzelli ce n lavorare__2026-12-21T08:00:00.000Z",
       "title": "I nuovi modelli di satira di Corrado Guzzanti: \"Su Trump, Delmastro e Donzelli ce n'è da lavorare\"",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOG9sTmM0R210QlhpSFB6Ym10blhqT3pKSHNSQWI2NzJfMXVfWXNlNkRHWlZvUHlfeXVCRzktTXZHdlo2cFdRYXVSb0YwUXJYbF80QS1ITjJiVW5wY1paS3BoYWpQbDNvN3ZjeURJUGpRSVpzb2EyX2M5RGNnaHZ1bFRhdDZNd1JhdWdoWXEwV2RoMnhwV2h5NGJWbE5zSjFJWE52UERVYjgtOWJKM3Y0OGNtZk0teERoZjBpTGlSSHJiZGxXcDFPTl9SbndLVVpNVC1Lc1hvYmtEV0pVZnZN?oc=5",
@@ -470,28 +432,6 @@
       ],
       "publishedAt": "2026-12-21T08:00:00.000Z",
       "excerpt": "Corrado Guzzanti’s new approaches to satire: “There’s plenty of material to work with on Trump, Delmastro and Donzelli”",
-      "originalLink": null,
-      "decoderError": "Google News decoder response missing garturlres"
-    },
-    {
-      "id": "affaritaliani.it__affaritaliani__rissa sfiorata senato anche delmastro atreju attacca m5s non hanno faccia aprire bocca video__2026-12-11T16:44:42.000Z",
-      "title": "Rissa sfiorata in Senato, anche Delmastro ad Atreju attacca il M5S: \"Non hanno la faccia per aprire bocca\". VIDEO",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX0NvYThXZkcxTGtiM1E3SUpDMVBSUXZ6aWF0OFRTQzNJYjBZOGRNQXB3US01OW42WFVmb3VLc1JlcUM4eXJvR1VMdHpWYV9SMWt1V0FLaVFacTVsdkFUeVBiNU9DNGZFN3RDVlV1OGdUa0U0Zi1aWDdXUG04YlJ2RmZ0czM0b0lzWEtSNHcydUJWSER3UDBnZmRVc05xVURPVkgyaEFpR3pVUUtHeVFKcE1DeWNQOUJ1WkpoY0M1UlYtVWR5dmNSSkFnRU5VRHEzelRwUU5mZUNZMnZPTVFLaGhDUmw2QQ?oc=5",
-      "googleNewsLink": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX0NvYThXZkcxTGtiM1E3SUpDMVBSUXZ6aWF0OFRTQzNJYjBZOGRNQXB3US01OW42WFVmb3VLc1JlcUM4eXJvR1VMdHpWYV9SMWt1V0FLaVFacTVsdkFUeVBiNU9DNGZFN3RDVlV1OGdUa0U0Zi1aWDdXUG04YlJ2RmZ0czM0b0lzWEtSNHcydUJWSER3UDBnZmRVc05xVURPVkgyaEFpR3pVUUtHeVFKcE1DeWNQOUJ1WkpoY0M1UlYtVWR5dmNSSkFnRU5VRHEzelRwUU5mZUNZMnZPTVFLaGhDUmw2QQ?oc=5",
-      "source": "Affaritaliani",
-      "sourceHost": "affaritaliani.it",
-      "queryLabel": "Filone giudiziario",
-      "matchedTerms": [
-        "intestazione fittizia di beni",
-        "antimafia",
-        "indagine Delmastro",
-        "pm Torino"
-      ],
-      "tags": [
-        "altro"
-      ],
-      "publishedAt": "2026-12-11T16:44:42.000Z",
-      "excerpt": "Rissa sfiorata in Senato, anche Delmastro ad Atreju attacca il M5S: \"Non hanno la faccia per aprire bocca\". VIDEO",
       "originalLink": null,
       "decoderError": "Google News decoder response missing garturlres"
     },
@@ -582,10 +522,10 @@
       "googleNewsLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ2dRdHk5NjZnaXF0UWNRdnZXRDN3QWpTQXY4NUlwNXNCRnMtaXNqOVNkamYzT2FqX2w5d0NjWXJVcXQ2VU1YQmZncXVGelh0aGxfRmg2Yl9vWWpkNVQ2OWdSb0FCM19FZF9oTzNnajRCT3VrdmVVLWpoOVowQjU2cFhqTXJFUlkzeTI5eWg2ajBDUEVJNVpBYm5HUjlWUWRRSDFHSWhYbE1oQzg?oc=5",
       "source": "Quotidiano Nazionale",
       "sourceHost": "quotidiano.net",
-      "queryLabel": "Delmastro generale",
+      "queryLabel": "Bisteccheria",
       "matchedTerms": [
-        "Delmastro",
-        "Andrea Delmastro"
+        "Bisteccheria d'Italia",
+        "bisteccheria"
       ],
       "tags": [
         "altro"

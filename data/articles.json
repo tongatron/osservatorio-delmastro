@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:06:56.625Z",
+  "generatedAt": "2027-01-01T01:34:00.272Z",
   "topic": {
     "title": "Osservatorio Caso Delmastro",
     "subtitle": "Articoli, spunti e riassunti sul caso Delmastro, i soci e la bisteccheria",
@@ -94,8 +94,8 @@
     ]
   },
   "window": {
-    "from": "2026-11-16T20:06:56.625Z",
-    "to": "2026-12-31T20:06:56.625Z",
+    "from": "2026-11-17T01:34:00.272Z",
+    "to": "2027-01-01T01:34:00.272Z",
     "days": 45
   },
   "sources": [
@@ -139,18 +139,18 @@
   "queries": [
     {
       "label": "Delmastro generale",
-      "fetchedArticles": 16,
-      "uniqueArticles": 8
-    },
-    {
-      "label": "Bisteccheria",
-      "fetchedArticles": 4,
-      "uniqueArticles": 1
+      "fetchedArticles": 18,
+      "uniqueArticles": 9
     },
     {
       "label": "Soci e societa'",
       "fetchedArticles": 4,
       "uniqueArticles": 1
+    },
+    {
+      "label": "Bisteccheria",
+      "fetchedArticles": 3,
+      "uniqueArticles": 0
     },
     {
       "label": "Persone collegate",
@@ -169,10 +169,6 @@
     }
   ],
   "timeline": [
-    {
-      "date": "2026-11-16",
-      "count": 0
-    },
     {
       "date": "2026-11-17",
       "count": 0
@@ -352,6 +348,10 @@
     {
       "date": "2026-12-31",
       "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "count": 0
     }
   ],
   "articles": [
@@ -522,10 +522,10 @@
       "googleNewsLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ2dRdHk5NjZnaXF0UWNRdnZXRDN3QWpTQXY4NUlwNXNCRnMtaXNqOVNkamYzT2FqX2w5d0NjWXJVcXQ2VU1YQmZncXVGelh0aGxfRmg2Yl9vWWpkNVQ2OWdSb0FCM19FZF9oTzNnajRCT3VrdmVVLWpoOVowQjU2cFhqTXJFUlkzeTI5eWg2ajBDUEVJNVpBYm5HUjlWUWRRSDFHSWhYbE1oQzg?oc=5",
       "source": "Quotidiano Nazionale",
       "sourceHost": "quotidiano.net",
-      "queryLabel": "Bisteccheria",
+      "queryLabel": "Delmastro generale",
       "matchedTerms": [
-        "Bisteccheria d'Italia",
-        "bisteccheria"
+        "Delmastro",
+        "Andrea Delmastro"
       ],
       "tags": [
         "altro"
